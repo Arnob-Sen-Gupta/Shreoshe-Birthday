@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#fbeee6">
+  <title>Happy Birthday, Didi!</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400;1,600&family=Playfair+Display:ital,wght@0,500;0,700;1,500&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="birthday" class="page-birthday">
+  <div class="particles" aria-hidden="true"></div>
+
+  <!-- ============ BACKGROUND MUSIC ============
+       Put your MP3 at: audio/birthday-music.mp3 -->
+  <audio id="bgMusic" src="audio/birthday-music.mp3" loop preload="auto"></audio>
+
+  <button class="music-btn" id="musicBtn" type="button" aria-label="Play music" aria-pressed="false">
+    <span class="eq" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+    <svg class="icon-play" viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg>
+    <svg class="icon-pause" viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M7 5h3.6v14H7zM13.4 5H17v14h-3.6z"/></svg>
+  </button>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <main>
+    <!-- ============ SECTION 1: HERO ============ -->
+    <section class="hero" id="hero">
+      <div class="orb orb-a" aria-hidden="true"></div>
+      <div class="orb orb-b" aria-hidden="true"></div>
+      <div class="hero-inner">
+        <div class="crest" aria-hidden="true"><span></span><b>♡</b><span></span></div>
+        <h1 class="hero-title">
+          <span class="line line-1">Happy Birthday,</span>
+          <span class="line line-2">Didi!</span>
+        </h1>
+        <p class="hero-sub">Today is all about celebrating someone truly special.</p>
+        <a href="#gallery" class="btn btn-ghost">Begin the celebration</a>
+      </div>
+      <div class="scroll-hint" aria-hidden="true"></div>
+    </section>
+
+    <!-- ============ SECTION 2: TWO-PHOTO GALLERY ============ -->
+    <section class="section gallery" id="gallery">
+      <header class="section-head reveal">
+        <h2>Moments Worth Keeping</h2>
+        <p>Two pictures, a thousand warm feelings.</p>
+      </header>
+      <div class="gallery-grid">
+        <!-- ▼▼ PHOTO 1: save your picture as images/sister-photo-1.jpg ▼▼ -->
+        <figure class="frame reveal">
+          <div class="frame-img"><img src="images/sister-photo-1.jpg" alt="Didi, photo one" loading="lazy"></div>
+          <figcaption>Always graceful</figcaption>
+        </figure>
+        <!-- ▼▼ PHOTO 2: save your picture as images/sister-photo-2.jpg ▼▼ -->
+        <figure class="frame reveal delay-1">
+          <div class="frame-img"><img src="images/sister-photo-2.jpg" alt="Didi, photo two" loading="lazy"></div>
+          <figcaption>Always smiling</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ============ SECTION 3: HEARTFELT WISHES ============ -->
+    <section class="section wishes" id="wishes">
+      <header class="section-head reveal">
+        <h2>Wishes From My Heart</h2>
+        <p>A few small words for a very big person in my life.</p>
+      </header>
+      <div class="wish-grid">
+        <article class="card glass reveal"><span class="card-mark">♡</span><p>You have always been the person I look up to. Thank you for every time you guided me with patience and love.</p></article>
+        <article class="card glass reveal delay-1"><span class="card-mark">✦</span><p>May your days be quiet, your heart be light, and peace follow you wherever you go.</p></article>
+        <article class="card glass reveal delay-2"><span class="card-mark">❀</span><p>I wish you strong health, steady success, and the joy of seeing every dream you carry come true.</p></article>
+        <article class="card glass reveal"><span class="card-mark">♡</span><p>May blessings find you in every season of life, in ways big and small, today and always.</p></article>
+        <article class="card glass reveal delay-1"><span class="card-mark">✦</span><p>The memories we have made are my most treasured things, and I am looking forward to making many more.</p></article>
+        <article class="card glass reveal delay-2"><span class="card-mark">❀</span><p>May your life be filled with smiles, laughter, and wonderful moments that you never want to end.</p></article>
+      </div>
+    </section>
+
+    <!-- ============ SECTION 4: SPECIAL MESSAGE ============ -->
+    <section class="section letter-section" id="message">
+      <article class="letter reveal">
+        <h2>A Special Message for Didi</h2>
+        <p class="salute">Dear Didi,</p>
+        <p>Some people are born into your life as family, and some of them also become your safe place. You are both for me.</p>
+        <p>An elder sister is the first friend, the first teacher, and the quiet strength behind so many small moments. You have been all of these, often without ever being asked, and often without ever expecting thanks.</p>
+        <p>On your birthday, I want you to know how much you are loved and how deeply you are respected. Your kindness is felt by everyone around you, and the warmth you carry makes every room feel like home.</p>
+        <p>Thank you for being exactly who you are. I am so proud to call you my sister.</p>
+        <p class="sign">With love and respect,<br><span>Arnob</span></p>
+      </article>
+    </section>
+
+    <!-- ============ SECTION 5: SHREOSHE & LALON ============ -->
+    <section class="section couple" id="couple">
+      <div class="couple-hearts" aria-hidden="true"><span>♡</span><span>♡</span><span>♡</span></div>
+      <div class="couple-card reveal">
+        <p class="names">Didi <i>&amp;</i> Jamai Babu</p>
+        <h2>A Beautiful Wish for Two</h2>
+        <p class="couple-msg">May you and Jamai Babu stay together forever, sharing endless love, happiness, peace, and countless beautiful memories. May your journey together always be filled with smiles and blessings.</p>
+      </div>
+    </section>
+
+    <!-- ============ SECTION 6: FINAL WISH ============ -->
+    <section class="section final" id="final">
+      <div class="final-inner reveal">
+        <div class="cake" aria-hidden="true">
+          <i class="flame"></i><i class="flame f2"></i><i class="flame f3"></i>
+          <span class="tier t1"></span><span class="tier t2"></span>
+        </div>
+        <h2>Once Again, Happy Birthday, Didi!</h2>
+        <p>May every new day bring you more reasons to smile, more dreams to achieve, and more beautiful memories to cherish.</p>
+        <button class="btn" type="button" id="confettiBtn">Send a shower of hearts</button>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="footer-hearts" aria-hidden="true"><span>♡</span><span>♡</span><span>♡</span><span>♡</span><span>♡</span></div>
+    <p class="made">Made with Love by <strong>Arnob</strong> <span class="heart">♡</span></p>
+    <p class="foot-msg">With all my love, wishing you endless happiness, Didi. May you and Jamai Babu stay together forever and live a beautiful life filled with love, laughter, peace, and countless blessings.</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
